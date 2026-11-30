@@ -275,6 +275,17 @@ body.body-light {
     display: flex;
 }
 
+.collections-all .products-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.collections-all .product-item {
+    display: flex;
+    flex-direction: column;
+}
+
 .image-wrapper {
     height: 350px;
     display: flex;

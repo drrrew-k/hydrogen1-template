@@ -120,7 +120,7 @@ function loadDeferredData(_a) {
 }
 function Collection() {
     var products = react_1.useLoaderData().products;
-    return (React.createElement("div", { className: "collection" },
+    return (React.createElement("div", { className: "collection collections-all" },
         React.createElement("h1", null, "Products"),
         React.createElement(PaginatedResourceSection_1.PaginatedResourceSection, { connection: products, resourcesClassName: "products-grid" }, function (_a) {
             var product = _a.node, index = _a.index;

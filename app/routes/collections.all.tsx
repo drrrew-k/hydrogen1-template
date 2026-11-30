@@ -57,7 +57,7 @@ export default function Collection() {
   const {products} = useLoaderData<typeof loader>();
 
   return (
-    <div className="collection">
+    <div className="collection collections-all">
       <h1>Products</h1>
       <PaginatedResourceSection
         connection={products}
