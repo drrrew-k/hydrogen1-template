@@ -95,6 +95,7 @@ function ProductItem({
         <Image
           alt={product.featuredImage.altText || product.title}
           aspectRatio="initial"
+          width="auto"
           data={product.featuredImage}
           loading={loading}
           sizes="(min-width: 45em) 400px, 100vw"

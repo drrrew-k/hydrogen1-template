@@ -133,7 +133,7 @@ function ProductItem(_a) {
     var variant = product.variants.nodes[0];
     var variantUrl = variants_1.useVariantUrl(product.handle, variant.selectedOptions);
     return (React.createElement(react_1.Link, { className: "product-item", key: product.id, prefetch: "intent", to: variantUrl },
-        product.featuredImage && (React.createElement(hydrogen_1.Image, { alt: product.featuredImage.altText || product.title, aspectRatio: "initial", data: product.featuredImage, loading: loading, sizes: "(min-width: 45em) 400px, 100vw" })),
+        product.featuredImage && (React.createElement(hydrogen_1.Image, { alt: product.featuredImage.altText || product.title, aspectRatio: "initial", width: "auto", data: product.featuredImage, loading: loading, sizes: "(min-width: 45em) 400px, 100vw" })),
         React.createElement("h4", null, product.title),
         React.createElement("small", null,
             React.createElement(hydrogen_1.Money, { data: product.priceRange.minVariantPrice }))));
