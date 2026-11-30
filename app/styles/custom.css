@@ -284,6 +284,7 @@ body.body-light {
 .collections-all .product-item {
     display: flex;
     flex-direction: column;
+    height: initial;
 }
 
 .image-wrapper {
