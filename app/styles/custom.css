@@ -269,6 +269,10 @@ body.body-light {
     /* height: 90%; */
     /* width: auto; */
     /* width: 100%; */
+
+    width: auto;
+    margin: auto;
+    display: flex;
 }
 
 .image-wrapper {
