@@ -57,7 +57,7 @@ exports.meta = function (_a) {
     // return [{title: `Hydrogen | Products`}];
     var data = _a.data;
     var storeTitle = data.store_settings.data.attributes.store_name || 'Hydrogen';
-    return [{ title: storeTitle + " | Blogs" }];
+    return [{ title: storeTitle + " | Products" }];
 };
 function loader(args) {
     return __awaiter(this, void 0, void 0, function () {

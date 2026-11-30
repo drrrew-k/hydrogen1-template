@@ -9,7 +9,7 @@ export const meta: MetaFunction<typeof loader> = ({data}) => {
   // return [{title: `Hydrogen | Products`}];
 
   const storeTitle = data.store_settings.data.attributes.store_name || 'Hydrogen';
-  return [{title: `${storeTitle} | Blogs`}];
+  return [{title: `${storeTitle} | Products`}];
 };
 
 export async function loader(args: LoaderFunctionArgs) {
