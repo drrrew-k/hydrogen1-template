@@ -58,7 +58,7 @@ export default function Collection() {
 
   return (
     <div className="collection collections-all">
-      <h1>Products</h1>
+      <h1>All products</h1>
       <PaginatedResourceSection
         connection={products}
         resourcesClassName="products-grid"
