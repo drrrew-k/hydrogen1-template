@@ -508,7 +508,7 @@ function SingleItem(_a) {
                             "$",
                             item.variants[Object.keys(item.variants)[0]].price)),
                     React.createElement("p", null,
-                        "sku: ", (_c = (_b = item.metafields[0]) === null || _b === void 0 ? void 0 : _b.value) !== null && _c !== void 0 ? _c : ''))))));
+                        "sku: ", (_c = (_b = item.metafields[0]) === null || _b === void 0 ? void 0 : _b.value) !== null && _c !== void 0 ? _c : '-'))))));
 }
 exports.SingleItem = SingleItem;
 function ProductItem(_a) {
