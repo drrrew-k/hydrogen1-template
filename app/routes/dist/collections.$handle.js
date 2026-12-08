@@ -491,6 +491,7 @@ function Collection() {
 }
 exports["default"] = Collection;
 function SingleItem(_a) {
+    var _b, _c;
     var item = _a.item, collections = _a.collections;
     return (React.createElement("div", { className: "product-link" },
         React.createElement("div", null,
@@ -507,8 +508,7 @@ function SingleItem(_a) {
                             "$",
                             item.variants[Object.keys(item.variants)[0]].price)),
                     React.createElement("p", null,
-                        "sku:",
-                        item.metafields[0].value))))));
+                        "sku: ", (_c = (_b = item.metafields[0]) === null || _b === void 0 ? void 0 : _b.value) !== null && _c !== void 0 ? _c : ''))))));
 }
 exports.SingleItem = SingleItem;
 function ProductItem(_a) {
