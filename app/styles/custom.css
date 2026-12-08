@@ -720,6 +720,7 @@ main .collection {
 
 .slider-item.single-item {
     max-width: 248px;
+    margin-bottom: 15px;
 }
 
 .footer-logo img {
