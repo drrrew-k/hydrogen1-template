@@ -845,6 +845,8 @@ main .collection {
         max-height: 150px;
         max-width: 80%;
         height: auto;
+        display: flex;
+        margin: auto;
     }
 
     .price-input .field {
