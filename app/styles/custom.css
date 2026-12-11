@@ -840,6 +840,13 @@ main .collection {
         position: fixed !important;
     }
 
+    .related-products .product-image img {
+        width: auto !important;
+        max-height: 150px;
+        max-width: 80%;
+        height: auto;
+    }
+
     .price-input .field {
         height: 33px !important;
     }
